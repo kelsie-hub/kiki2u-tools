@@ -1,0 +1,663 @@
+{
+ "theme": {
+  "bg": [
+   238,
+   246,
+   252
+  ],
+  "bg2": [
+   214,
+   234,
+   250
+  ],
+  "ink": [
+   10,
+   30,
+   66
+  ],
+  "acc": [
+   0,
+   158,
+   224
+  ],
+  "acc2": [
+   0,
+   84,
+   160
+  ],
+  "deep": [
+   0,
+   84,
+   160
+  ],
+  "mute": [
+   70,
+   95,
+   130
+  ],
+  "shop": "Kiki2U家｜澳洲直邮",
+  "style": "clean"
+ },
+ "product": {
+  "name": "Cicaplast B5 舒缓系列 5 款",
+  "en": "La Roche-Posay Cicaplast B5",
+  "photo": "/tmp/claude-0/-home-user/a37f2d08-9a7d-57f5-af76-8485b00e789e/scratchpad/brand_off/LaRochePosay/LaRochePosay_01_product_cicaplast_balm_b5plus.jpg",
+  "crop": null,
+  "nums": [
+   [
+    "5%",
+    "维生素B5（泛醇）\n霜和喷雾"
+   ],
+   [
+    "10%",
+    "维生素B5\nB5 精华 30mL"
+   ],
+   [
+    "3 个月+",
+    "霜和喷雾\n宝宝到大人都能用"
+   ],
+   [
+    "5 款",
+    "霜 40/100mL、喷雾、精华、面膜"
+   ],
+   [
+    "15 cm",
+    "喷雾离皮肤 15 cm 喷"
+   ],
+   [
+    "15 分钟",
+    "面膜每次敷 15 分钟"
+   ],
+   [
+    "每天 2 次",
+    "B5+ 霜：洗净擦干后涂"
+   ]
+  ],
+  "lines": [
+   "重点成分：泛醇 B5 · 积雪草苷 · Tribioma 益生元复合成分",
+   "无香精；脸和身体都能用，霜也能涂嘴唇",
+   "B5 精华包装写 24 小时保湿（25 位女性仪器测试）"
+  ],
+  "src": "资料：理肤泉官网产品页和包装",
+  "ingr": [
+   {
+    "cn": "泛醇（维生素B5）",
+    "en": "Panthenol (Pro-Vitamin B5) · 霜和喷雾 5% · 精华 10%",
+    "big": [
+     "5%",
+     "霜和喷雾的浓度；B5 精华是 10%"
+    ],
+    "what": "护肤里常见的保湿成分。涂在皮肤上会转成泛酸，帮角质层留住水分，让发干发紧的皮肤觉得舒服。",
+    "study": "研究综述指出：外用泛醇帮角质层留住水分、减少水分流失。",
+    "src": "Proksch E et al. J Dermatolog Treat 2017",
+    "img": {
+     "img": "/tmp/claude-0/-home-user/a37f2d08-9a7d-57f5-af76-8485b00e789e/scratchpad/brand_off/LaRochePosay/LaRochePosay_03_texture_cicaplast_balm.jpg",
+     "crop": [
+      0,
+      120,
+      1200,
+      760
+     ],
+     "cap": "图片：理肤泉官网 · 霜的质地"
+    }
+   }
+  ],
+  "rows": [
+   {
+    "file": "配方逻辑",
+    "label": "The formula",
+    "title": "三样分工，都不加香精",
+    "sub": "为什么这几样放在一起",
+    "rows": [
+     [
+      "① 泛醇 B5",
+      "5%（精华 10%）。帮皮肤留住水分，是整个系列的主角。"
+     ],
+     [
+      "② 积雪草苷",
+      "Madecassoside，来自积雪草，舒缓敏感肌。"
+     ],
+     [
+      "③ Tribioma",
+      "B5+ 霜新配方加入的益生元复合成分，照顾皮肤微生态。"
+     ],
+     [
+      "霜里还有",
+      "乳木果脂、甘油、理肤泉温泉水：滋润但吸收快，不留白痕。"
+     ],
+     [
+      "喷雾里还有",
+      "甘油、铜、锰：轻薄透明，干得快，不油不黏。"
+     ],
+     [
+      "没有的",
+      "无香精；霜无羊毛脂，喷雾无酒精。"
+     ]
+    ],
+    "note": "成分作用为公开资料整理，不是本产品的测试结果。"
+   },
+   {
+    "file": "5款怎么选",
+    "label": "Which one",
+    "title": "5 款怎么选",
+    "sub": "同一个 B5 系列 · 4 种用法",
+    "colw": 330,
+    "rows": [
+     [
+      "B5+ 舒缓霜 40mL",
+      "招牌霜，随身带。皮肤干、局部粗糙、容易泛红的敏感肌。"
+     ],
+     [
+      "B5+ 舒缓霜 100mL",
+      "同一款霜的大支。全家一起用，手肘、膝盖、脚跟大面积涂。"
+     ],
+     [
+      "B5 喷雾 100mL",
+      "不用手碰皮肤。背部等大面积、不方便涂的地方。"
+     ],
+     [
+      "B5 精华 30mL",
+      "10% B5 的脸部精华，清爽好推开。早晚 2–3 滴，再涂面霜。"
+     ],
+     [
+      "B5 面膜 5 片",
+      "每片 25g，可降解棉布。敷 15 分钟，取下后把精华拍开。"
+     ]
+    ],
+    "img": {
+     "img": "/tmp/claude-0/-home-user/a37f2d08-9a7d-57f5-af76-8485b00e789e/scratchpad/brand_off/LaRochePosay/LaRochePosay_05_cicaplast_spray_in_hand.jpg",
+     "crop": [
+      0,
+      150,
+      590,
+      1000
+     ],
+     "w": 600,
+     "cap": "图片：理肤泉官网 · 喷雾拿在手里"
+    }
+   },
+   {
+    "file": "怎么用",
+    "label": "How to use",
+    "title": "一家人一天怎么用",
+    "sub": "官方用法 · 白天出门前记得防晒",
+    "rows": [
+     [
+      "早上",
+      "洗完脸用 B5 精华 2–3 滴，再薄涂一层 B5+ 霜，出门前防晒。"
+     ],
+     [
+      "白天",
+      "在空调房或户外觉得干，离皮肤 15 cm 喷 B5 喷雾，喷时闭上眼睛和嘴。"
+     ],
+     [
+      "洗澡后",
+      "趁皮肤微湿，手肘、膝盖、脚跟厚涂 B5+ 霜。"
+     ],
+     [
+      "放松的晚上",
+      "洗完脸敷 B5 面膜 15 分钟，取下后把剩下的精华轻拍到吸收。"
+     ],
+     [
+      "宝宝",
+      "3 个月以上，洗澡后少量涂在干的地方。"
+     ],
+     [
+      "霜的用法",
+      "每天 2 次，涂在洗干净、擦干的皮肤上；脸、身体、嘴唇都能涂。"
+     ]
+    ],
+    "img": {
+     "img": "/tmp/claude-0/-home-user/a37f2d08-9a7d-57f5-af76-8485b00e789e/scratchpad/brand_off/LaRochePosay/LaRochePosay_02_model_cicaplast_balm_face.jpg",
+     "crop": null,
+     "cap": "图片：理肤泉官网 · 上脸的样子",
+     "w": 860
+    }
+   },
+   {
+    "file": "系列搭配",
+    "label": "Pairing",
+    "title": "官网搭配 · 5 款怎么搭",
+    "sub": "理肤泉官网产品页的搭配 + 同系列接着用",
+    "colw": 300,
+    "rows": [
+     [
+      "官网搭配：霜 + 精华",
+      "官网把 B5 精华和 B5+ 霜配成一套：先精华，后霜。"
+     ],
+     [
+      "官网搭配：面膜",
+      "官网的面膜步骤：先敷 B5 面膜，接着用 B5 精华。"
+     ],
+     [
+      "B5+ 舒缓霜 40mL",
+      "洗完澡趁皮肤微湿涂。嘴唇干换 Cicaplast 唇膏，手干用护手霜。"
+     ],
+     [
+      "B5+ 舒缓霜 100mL",
+      "一家人放一支在浴室，洗完澡全身都能涂；出门随身带 40mL 小支。"
+     ],
+     [
+      "B5 喷雾 100mL",
+      "先喷喷雾，等干了再涂 B5+ 霜。适合又干又不想用手多碰的地方。"
+     ],
+     [
+      "B5 精华 30mL",
+      "精华之后接 B5+ 霜或 Hyalu B5 面霜，早上出门前防晒。"
+     ],
+     [
+      "B5 面膜 5 片",
+      "敷完不用洗，接着涂 B5+ 霜，把精华留在皮肤上。"
+     ]
+    ],
+    "hl": null,
+    "note": "官网搭配来源：laroche-posay.com.au 产品页（12 Dec 查看）。喷雾页面没有写搭配。"
+   },
+   {
+    "file": "研究怎么说",
+    "label": "Research",
+    "title": "皮肤干，研究怎么说",
+    "sub": "公开文献摘要 · 不是本产品的测试结果",
+    "colw": 330,
+    "rows": [
+     [
+      "空气干",
+      "在 25°C、湿度低于 20% 的房间待 6 小时，前臂皮肤水分流失多了 26.7%，没涂东西的脸粗糙度多了 7.4%。Park 2023, Skin Res Technol"
+     ],
+     [
+      "坚持保湿",
+      "汇总 77 项研究的综述里，其中 6 项研究（607 人）显示：皮肤容易干痒的人坚持用保湿霜，再次变差的风险约为不用的三分之一。Cochrane 综述 van Zuuren 2017"
+     ],
+     [
+      "什么时候涂",
+      "洗完澡趁皮肤还微湿就涂；乳霜和膏状比乳液更能锁住水分；选无香精的。美国皮肤科学会 AAD"
+     ],
+     [
+      "洗澡",
+      "用温水不用热水，洗 5 到 10 分钟，洗完轻轻拍干，再马上涂。美国皮肤科学会 AAD"
+     ]
+    ],
+    "note": "研究为公开文献摘要，不是本产品的测试结果。"
+   },
+   {
+    "file": "常见问题和注意",
+    "label": "Good to know",
+    "title": "常见问题 · 用之前看一眼",
+    "colw": 330,
+    "rows": [
+     [
+      "霜和喷雾怎么选？",
+      "霜更滋润；喷雾不用手碰，适合大面积。"
+     ],
+     [
+      "宝宝能用吗？",
+      "霜和喷雾 3 个月以上宝宝可以用。"
+     ],
+     [
+      "会黏腻吗？",
+      "B5+ 霜吸收快，不留白痕，不黏。"
+     ],
+     [
+      "脸上能用吗？",
+      "都能用在脸上，喷雾喷时闭上眼睛和嘴。"
+     ],
+     [
+      "面膜多久敷一次？",
+      "每次 15 分钟，按自己皮肤感觉来。"
+     ],
+     [
+      "是澳洲版吗？",
+      "是澳洲门店在售版，发货前核对 EXP。"
+     ],
+     [
+      "注意",
+      "不要吞食；放在儿童拿不到的地方；进入眼睛请马上用清水冲洗；破损的皮肤不要用喷雾和面膜。"
+     ]
+    ]
+   }
+  ],
+  "inci_list": [
+   {
+    "name": "B5+ 舒缓霜 40mL / 100mL 全成分",
+    "file": "B5舒缓霜",
+    "rows": [
+     [
+      "Water",
+      "水"
+     ],
+     [
+      "Hydrogenated Polyisobutene",
+      "氢化聚异丁烯"
+     ],
+     [
+      "Dimethicone",
+      "聚二甲基硅氧烷"
+     ],
+     [
+      "Glycerin",
+      "甘油"
+     ],
+     [
+      "Butyrospermum Parkii Butter",
+      "牛油果树（BUTYROSPERMUM PARKII）果脂"
+     ],
+     [
+      "Panthenol",
+      "泛醇"
+     ],
+     [
+      "Zea Mays Starch",
+      "玉米（ZEA MAYS）淀粉"
+     ],
+     [
+      "Propanediol",
+      "1,3-丙二醇"
+     ],
+     [
+      "Butylene Glycol",
+      "丁二醇"
+     ],
+     [
+      "Cetyl PEG/PPG-10/1 Dimethicone",
+      "鲸蜡基 PEG/PPG-10/1 聚二甲基硅氧烷"
+     ],
+     [
+      "Trihydroxystearin",
+      "三羟基硬脂精"
+     ],
+     [
+      "Centella Asiatica Leaf Extract",
+      "积雪草（CENTELLA ASIATICA）叶提取物"
+     ],
+     [
+      "Polymnia Sonchifolia Root Juice",
+      "菊薯（POLYMNIA SONCHIFOLIA）根汁"
+     ],
+     [
+      "Zinc Gluconate",
+      "葡糖酸锌"
+     ],
+     [
+      "Madecassoside",
+      "羟基积雪草甙"
+     ],
+     [
+      "Manganese Gluconate",
+      "葡糖酸锰"
+     ],
+     [
+      "Alpha-Glucan Oligosaccharide",
+      "α-葡聚糖寡糖"
+     ],
+     [
+      "Silica",
+      "硅石"
+     ],
+     [
+      "Aluminum Hydroxide",
+      "氢氧化铝"
+     ],
+     [
+      "Magnesium Sulfate",
+      "硫酸镁"
+     ],
+     [
+      "Mannose",
+      "甘露糖"
+     ],
+     [
+      "Capryloyl Glycine",
+      "辛酰甘氨酸"
+     ],
+     [
+      "Caprylyl Glycol",
+      "辛甘醇"
+     ],
+     [
+      "Vitreoscilla Ferment",
+      "透明颤菌发酵产物"
+     ],
+     [
+      "Citric Acid",
+      "柠檬酸"
+     ],
+     [
+      "Trisodium Ethylenediamine Disuccinate",
+      "乙二胺二琥珀酸三钠"
+     ],
+     [
+      "Lactobacillus",
+      "乳酸杆菌"
+     ],
+     [
+      "Acetylated Glycol Stearate",
+      "乙酰化（乙二醇硬脂酸酯）"
+     ],
+     [
+      "Maltodextrin",
+      "麦芽糊精"
+     ],
+     [
+      "Polyglyceryl-4 Isostearate",
+      "聚甘油-4 异硬脂酸酯"
+     ],
+     [
+      "Tocopherol",
+      "生育酚（维生素E）"
+     ],
+     [
+      "Pentaerythrityl Tetra-Di-T-Butyl Hydroxyhydrocinnamate",
+      "季戊四醇四（双-叔丁基羟基氢化肉桂酸）酯"
+     ],
+     [
+      "CI 77891",
+      "CI 77891"
+     ]
+    ],
+    "src": "skinsort.com（欧洲配方）"
+   },
+   {
+    "name": "B5 舒缓喷雾 100mL 全成分",
+    "file": "B5喷雾",
+    "rows": [
+     [
+      "Aqua/Water",
+      "水"
+     ],
+     [
+      "Glycerin",
+      "甘油"
+     ],
+     [
+      "Propanediol",
+      "1,3-丙二醇"
+     ],
+     [
+      "Panthenol",
+      "泛醇"
+     ],
+     [
+      "Pentylene Glycol",
+      "1,2-戊二醇"
+     ],
+     [
+      "Sodium Citrate",
+      "柠檬酸钠"
+     ],
+     [
+      "Mannose",
+      "甘露糖"
+     ],
+     [
+      "Madecassoside",
+      "羟基积雪草甙"
+     ],
+     [
+      "Manganese Gluconate",
+      "葡糖酸锰"
+     ],
+     [
+      "Sodium Chloride",
+      "氯化钠"
+     ],
+     [
+      "Coco-Betaine",
+      "椰油基甜菜碱"
+     ],
+     [
+      "Caprylyl Glycol",
+      "辛甘醇"
+     ],
+     [
+      "Citric Acid",
+      "柠檬酸"
+     ],
+     [
+      "Trisodium Ethylenediamine Disuccinate",
+      "乙二胺二琥珀酸三钠"
+     ]
+    ],
+    "src": "澳洲零售商产品页"
+   },
+   {
+    "name": "B5 精华 30mL 全成分",
+    "file": "B5精华",
+    "rows": [
+     [
+      "Aqua/Water",
+      "水"
+     ],
+     [
+      "Panthenol",
+      "泛醇"
+     ],
+     [
+      "Glycerin",
+      "甘油"
+     ],
+     [
+      "Alcohol Denat",
+      "变性乙醇"
+     ],
+     [
+      "Dimethicone",
+      "聚二甲基硅氧烷"
+     ],
+     [
+      "Hydroxyethylpiperazine Ethane Sulfonic Acid",
+      "羟乙基哌嗪乙烷磺酸"
+     ],
+     [
+      "PEG-20 Methyl Glucose Sesquistearate",
+      "PEG-20 甲基葡糖倍半硬脂酸酯"
+     ],
+     [
+      "Sodium Hyaluronate",
+      "透明质酸钠"
+     ],
+     [
+      "Ammonium Polyacryloyldimethyl Taurate",
+      "聚丙烯酰基二甲基牛磺酸铵"
+     ],
+     [
+      "Caprylyl Glycol",
+      "辛甘醇"
+     ],
+     [
+      "Vitreoscilla Ferment",
+      "透明颤菌发酵产物"
+     ],
+     [
+      "Citric Acid",
+      "柠檬酸"
+     ],
+     [
+      "Xanthan Gum",
+      "黄原胶"
+     ],
+     [
+      "Octyldodecanol",
+      "辛基十二醇"
+     ],
+     [
+      "Tocopherol",
+      "生育酚（维生素E）"
+     ],
+     [
+      "Phenoxyethanol",
+      "苯氧乙醇"
+     ]
+    ],
+    "src": "laroche-posay.ca"
+   },
+   {
+    "name": "B5 舒缓面膜 全成分",
+    "file": "B5面膜",
+    "rows": [
+     [
+      "Water",
+      "水"
+     ],
+     [
+      "Glycerin",
+      "甘油"
+     ],
+     [
+      "Propanediol",
+      "1,3-丙二醇"
+     ],
+     [
+      "Butylene Glycol",
+      "丁二醇"
+     ],
+     [
+      "Propylene Glycol",
+      "丙二醇"
+     ],
+     [
+      "Pentylene Glycol",
+      "1,2-戊二醇"
+     ],
+     [
+      "PEG/PPG/Polybutylene Glycol-8/5/3 Glycerin",
+      "PEG/PPG/聚丁二醇-8/5/3 甘油"
+     ],
+     [
+      "Madecassoside",
+      "羟基积雪草甙"
+     ],
+     [
+      "Sodium Hyaluronate",
+      "透明质酸钠"
+     ],
+     [
+      "Sodium Polyacrylate",
+      "聚丙烯酸钠"
+     ],
+     [
+      "Ammonium Polyacryloyldimethyl Taurate",
+      "聚丙烯酰基二甲基牛磺酸铵"
+     ],
+     [
+      "Disodium EDTA",
+      "EDTA 二钠"
+     ],
+     [
+      "Citric Acid",
+      "柠檬酸"
+     ],
+     [
+      "Xanthan Gum",
+      "黄原胶"
+     ],
+     [
+      "Panthenol",
+      "泛醇"
+     ]
+    ],
+    "src": "skinsort.com"
+   }
+  ],
+  "cut": "/tmp/claude-0/-home-user/a37f2d08-9a7d-57f5-af76-8485b00e789e/scratchpad/lrp/cutouts/baume40_透明底.png"
+ }
+}

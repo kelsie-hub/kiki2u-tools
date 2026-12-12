@@ -1,3 +1,3 @@
 # pricing
 
-程序到了以后在这里写用法。How to run each program here will be written when it arrives.
+定价程序到了放这里。Pricing programs go here when they arrive.

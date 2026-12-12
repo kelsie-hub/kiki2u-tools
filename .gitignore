@@ -38,3 +38,6 @@ __pycache__/
 .venv/
 venv/
 .DS_Store
+
+# Run list for the brief batch (ids and brand looks only, no prices)
+!briefs/queue.tsv

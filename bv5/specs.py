@@ -1,0 +1,67 @@
+# Per-listing specs for v5 (10 Dec 2026). Crops keep the official photos' baked-in English text out.
+import brandbuild as BB
+BB.BRAND.update({
+ 'RoC': dict(img=('RoC_20_model_crepe_repair_face_neck.jpg', (0, 0, 1, .38), .5), h='1957 年，诞生于法国巴黎',
+             one='RoC 由配方师 Jean-Charles Lissarrague 博士创立，从低敏护肤起家，官网标语 Clinically Proven。',
+             pts=[('1957', '在巴黎老字号 Pharmacie Rogé Cavaillès 创立'), ('1960 起', '和皮肤科一起做研究'), ('1987', '推出 Myosphère 脂质体乳液'), ('视黄醇', '研究出让视黄醇保持稳定的方法，今天视黄醇系列的基础')]),
+ 'BeautyOfJoseon': dict(img=('BeautyOfJoseon_08_model_duo_dynasty_cream.jpg', None, .3), h='来自朝鲜时代的韩方灵感',
+             one='Beauty of Joseon 来自韩国首尔，配方灵感来自朝鲜时代女学者写的生活百科《闺閤丛书》。',
+             pts=[('韩方', '人参、大米、青梅、红豆、蜂胶，都是韩方常用的材料'), ('代表作', 'Relief Sun 防晒和 Dynasty 面霜'), ('官网说', '不做动物测试，产品做过 HRIPT 人体重复斑贴测试'), ('标语', 'Inspired by Hanbang. Connected by Community.')]),
+ 'TheOrdinary': dict(img=('TheOrdinary_19_cover_multi_peptide_eye.jpg', None, .3), h='成分和浓度，直接写在瓶子上',
+             one='The Ordinary 2016 年由 Brandon Truaxe 在加拿大多伦多创立，官网标语 Skincare with Integrity。',
+             pts=[('2016', '多伦多创立，属于 DECIEM'), ('代表作', '2% 透明质酸 + B5、10% 烟酰胺 + 1% 锌'), ('看包装', '每瓶都写明主要成分和浓度，按需要选'), ('品牌说', '纯素配方，不做动物测试')]),
+})
+R = 'rocskincare.com.au 和 rocskincare.com 产品页（7 Dec 2026 读取）'
+TOP = (0, 0, 1, .6)
+def RT(t, *items): return dict(t=t, items=list(items), src=R)
+SP = [
+ # ---- RoC: white page, navy type, thin tracked caps, outline buttons, close-up skin photos
+ dict(id='roc01', brand='RoC', hero=('RoC_12_model_retinol_capsules.jpg', (0, 0, 1, .52), .5), en='Retinol Correxion', h1='视黄醇，从一颗胶囊开始', h1s='胶囊 10 / 30 颗 · 眼霜 · 保湿面霜 · 洁面棉片',
+      key=('RoC_09_texture_deep_wrinkle_serum.jpg', (0, .5, 1, 1), .5), key_t='初次用视黄醇，这样选', how=('RoC_13_model_derm_correxion_eye_repair.jpg', (0, 0, 1, .42), .5), tex=('RoC_05_brand_texture_background.jpg', None, .5),
+      proof=RT('胶囊用 1 晚，97% 觉得更顺滑', ('97%', '视黄醇胶囊用 1 晚，觉得皮肤更顺滑'), ('63%', '用 1 周，皮肤水分多 63%'), ('3/4', '用 4 周，4 个人里 3 个说比预期好'), ('0', '测试里全部受试者没有刺激感'))),
+ dict(id='roc02', brand='RoC', hero=('RoC_10_model_deep_wrinkle_rich_cream.jpg', (0, 0, 1, .34), .5), en='Deep Wrinkle', h1='用惯视黄醇，再进一步', h1s='全脸精华 · 纹路点涂精华 · 晚霜 · 滋润面霜',
+      key=('RoC_11_texture_deep_wrinkle_rich_cream.jpg', (0, 0, 1, .36), .5), key_t='4 款各管哪里', how=('RoC_04_lifestyle.jpg', None, .5), tex=('RoC_09_texture_deep_wrinkle_serum.jpg', (0, .5, 1, 1), .5),
+      proof=RT('点涂精华用 4 周，97% 深纹看起来少了', ('94%', '纹路点涂精华：几分钟觉得更顺滑（仪器测，31 人）'), ('97%', '点涂精华用 4 周，深纹看起来少了（31 人）'), ('89%', '全脸精华用 12 周，深纹看起来少了'), ('100h', '滋润面霜保湿 100 小时'))),
+ dict(id='roc03', brand='RoC', hero=('RoC_14_model_fill_treat_serum.jpg', (0, .45, 1, 1), .5), en='Derm Correxion', h1='脸、颈、眼、唇，分开照顾', h1s='面颈霜 · 眼霜 · 点涂 · 精华棒 · 唇部精华 · 洁面',
+      key=('RoC_15_texture_fill_treat_serum.jpg', (0, 0, .55, .6), .5), key_t='6 款各管一处', how=('RoC_13_model_derm_correxion_eye_repair.jpg', (0, 0, 1, .42), .5), tex=('RoC_05_brand_texture_background.jpg', None, .3),
+      proof=RT('面颈霜用 1 周，颈部横纹看起来少了 49%', ('49%', '面颈霜用 1 周，颈部横纹看起来少了'), ('97%', '点涂精华几分钟，觉得细纹看起来被填平'), ('87%', '金属头眼霜用 8 周，觉得黑眼圈看起来少了（32 人）'), ('90%', '唇部精华 3 分钟，觉得双唇更饱满'))),
+ dict(id='roc04', brand='RoC', hero=('RoC_16_model_hydration_capsules.jpg', (0, 0, 1, .45), .5), en='Hydration+ · Even Tone', h1='不含视黄醇，也能水润饱满', h1s='保湿精华胶囊 · 精华棒 · 眼霜 · 面霜 · 匀净系列',
+      key=('RoC_17_texture_hydration_capsules.jpg', (.2, .38, 1, .88), .5), key_t='保湿和匀净，怎么选', how=('RoC_06_model_hydration_serum_stick.jpg', (0, .66, 1, 1), .5), tex=('RoC_07_texture_hydration_serum_stick.jpg', (0, .46, 1, .86), .5),
+      proof=RT('胶囊用 1 晚，全部受试者觉得更饱满', ('2x', '保湿精华胶囊用 1 晚，皮肤水分多 2 倍'), ('72h', 'Hydration+ 面霜保湿 72 小时'), ('97%', '匀净眼霜用 8 周，觉得黑眼圈好了（仪器测，31 人）'), ('90%', '匀净面霜用 1 周，觉得肤色更匀'))),
+ dict(id='roc05', brand='RoC', hero=('RoC_18_model_revive_glow_serum.jpg', (0, 0, 1, .55), .5), en='Revive + Glow · Crêpe Repair', h1='维C 好气色，脖子也照顾到', h1s='维C洁面 · 精华 · 眼部棒 · 啫喱面霜 · 面颈霜',
+      key=('RoC_19_texture_revive_glow_serum.jpg', (.55, .35, 1, .85), .5), key_t='5 款怎么搭', how=('RoC_20_model_crepe_repair_face_neck.jpg', (0, 0, 1, .38), .5), tex=('RoC_05_brand_texture_background.jpg', None, .6),
+      proof=RT('维C精华用 4 周，93% 觉得肤色更匀', ('94%', '维C精华马上觉得更有光泽和弹性'), ('93%', '维C精华用 4 周，觉得肤色更匀'), ('70%', '啫喱面霜用 4 周，皮肤水分多 70%'), ('94%', 'Crêpe 面颈霜用 4 周，觉得颈纹少了（33 人）'))),
+ dict(id='roc06', brand='RoC', hero=('RoC_05_brand_texture_background.jpg', None, .5), en='Soleil-Protect SPF 50', h1='清爽一层，出门安心', h1s='清透款 + 柔滑款 · SPF50 · 50mL',
+      key=('RoC_05_brand_texture_background.jpg', None, .4), key_t='两款怎么选', how=('RoC_04_lifestyle.jpg', None, .5), tex=('RoC_07_texture_hydration_serum_stick.jpg', (0, .46, 1, .86), .5),
+      proof=RT('UVA + UVB 广谱 SPF50', ('SPF50', 'UVA + UVB 广谱'), ('2', '清透款和柔滑款，按肤感选'), ('50mL', '轻薄乳液，不泛白（官网没给数字）'))),
+ # ---- Beauty of Joseon: cream / pink pages, centred serif, dark filled buttons, Hanbang ingredient art
+ dict(id='boj01', brand='BeautyOfJoseon', hero=('BeautyOfJoseon_12_model_ginseng_cleansing_oil.jpg', (0, 0, 1, .78), .35), en='Cleansing, the Hanbang way', h1='卸得干净，洗完不紧绷', h1s='人参卸妆油 · 大米卸妆膏 · 青梅洁面 · 杏花去角质',
+      key=('BeautyOfJoseon_21_texture_cleansing_balm.jpg', (0, .3, 1, 1), .5), key_t='卸妆和洁面怎么选', how=('BeautyOfJoseon_09_model_green_plum_cleanser.jpg', (0, .14, 1, 1), .3), tex=('BeautyOfJoseon_04_campaign_green_plum.jpg', (0, 0, 1, .8), .5)),
+ dict(id='boj02', brand='BeautyOfJoseon', hero=('BeautyOfJoseon_13_model_rice_toner.jpg', (0, 0, 1, .8), .35), en='Toners & essence water', h1='洗完脸，先拍这一层水', h1s='青梅果酸水 · 大米水乳 · 人参精华水',
+      key=('BeautyOfJoseon_19_texture_rice_toner.jpg', (0, .35, 1, 1), .5), key_t='3 款水，按皮肤选', how=('BeautyOfJoseon_14_model_ginseng_essence.jpg', (.3, .25, 1, 1), .3), tex=('BeautyOfJoseon_02_campaign_rice_brightening.jpg', (0, 0, 1, .8), .5)),
+ dict(id='boj03', brand='BeautyOfJoseon', hero=('BeautyOfJoseon_15_model_revive_eye_serum.jpg', None, .35), en='Serums & eye serum', h1='韩方精华，一款管一件事', h1s='蜂胶 · 大米 · 人参蜗牛 · 绿茶 · 维C · 眼部精华',
+      key=('BeautyOfJoseon_22_texture_ginseng_snail_serum.jpg', (0, .3, 1, 1), .5), key_t='5 款精华怎么选', how=('BeautyOfJoseon_16_model_texture_eye_serum.jpg', None, .4), tex=('BeautyOfJoseon_06_ingredient_art_propolis.jpg', None, .4)),
+ dict(id='boj04', brand='BeautyOfJoseon', hero=('BeautyOfJoseon_07_model_dynasty_cream.jpg', (0, 0, 1, .85), .3), en='Creams & masks', h1='Dynasty 面霜，水润一整天', h1s='3 款面霜 · 2 款涂抹面膜 · 积雪草布膜',
+      key=('BeautyOfJoseon_20_texture_red_bean_mask.jpg', None, .5), key_t='面霜和面膜怎么选', how=('BeautyOfJoseon_11_model_red_bean_mask.jpg', None, .3), tex=('BeautyOfJoseon_05_ingredient_art_ginseng.jpg', None, .4)),
+ # ---- The Ordinary: white / light-grey lab look, black sans, outline pill buttons, model close-ups
+ dict(id='to01', brand='TheOrdinary', hero=('TheOrdinary_06_model_nmf_moisturizer.jpg', TOP, .5), en='Cleansers', h1='温和洁面，护肤从这里开始', h1s='角鲨烷卸妆膏 · 乳霜洁面 · 起泡啫喱',
+      key=('TheOrdinary_07_ingredients_nmf_moisturizer.jpg', (.55, .3, 1, 1), .5), key_t='3 种洁面怎么选', how=('TheOrdinary_03_model_hyaluronic_acid_b5.jpg', TOP, .5), tex=('TheOrdinary_04_ingredients_hyaluronic_acid_b5.jpg', (.55, .2, 1, 1), .5)),
+ dict(id='to02', brand='TheOrdinary', hero=('TheOrdinary_08_model_glycolic_toner.jpg', TOP, .5), en='Exfoliation', h1='果酸、乳酸、水杨酸，浓度写清楚', h1s='7% 果酸水 · 10% 乳酸 · 酵母牛奶水 · 水杨酸泥膜',
+      key=('TheOrdinary_09_ingredients_glycolic_toner.jpg', (.5, .25, 1, 1), .5), key_t='去角质怎么选', how=('TheOrdinary_10_cover_glycolic_toner.jpg', None, .35), tex=('TheOrdinary_09_ingredients_glycolic_toner.jpg', (.5, .25, 1, 1), .3)),
+ dict(id='to03', brand='TheOrdinary', hero=('TheOrdinary_03_model_hyaluronic_acid_b5.jpg', TOP, .5), en='Hydrating serums', h1='透明质酸和烟酰胺，一看就懂', h1s='透明质酸 · 烟酰胺 · 舒缓屏障 · 维C衍生物',
+      key=('TheOrdinary_02_ingredients_niacinamide_zinc.jpg', (.55, 0, 1, 1), .5), key_t='4 种精华怎么选', how=('TheOrdinary_01_model_niacinamide_zinc.jpg', TOP, .5), tex=('TheOrdinary_04_ingredients_hyaluronic_acid_b5.jpg', (.55, .2, 1, 1), .5)),
+ dict(id='to04', brand='TheOrdinary', hero=('TheOrdinary_17_model_azelaic_acid.jpg', TOP, .5), en='Moisturisers & oils', h1='锁住水分，按肤质选面霜', h1s='NMF 面霜 · 啫喱 · 滋润霜 · 微乳液 · 玫瑰果油',
+      key=('TheOrdinary_07_ingredients_nmf_moisturizer.jpg', (.55, .25, 1, 1), .5), key_t='6 款怎么选', how=('TheOrdinary_06_model_nmf_moisturizer.jpg', TOP, .5), tex=('TheOrdinary_07_ingredients_nmf_moisturizer.jpg', (.55, .25, 1, 1), .3)),
+ dict(id='to05', brand='TheOrdinary', hero=('TheOrdinary_11_model_multi_peptide_ha.jpg', (0, 0, 1, .5), .5), en='Retinoids & peptides', h1='视黄醇和胜肽，一步步加', h1s='视黄醇 · 表情纹胜肽 · 多重胜肽 · 铜胜肽',
+      key=('TheOrdinary_14_infographic_copper_peptides.jpg', (.6, 0, 1, 1), .5), key_t='6 款怎么选', how=('TheOrdinary_13_model_copper_peptides.jpg', TOP, .5), tex=('TheOrdinary_16_ingredients_retinol_emulsion.jpg', (.6, 0, 1, 1), .5)),
+ dict(id='to06', brand='TheOrdinary', hero=('TheOrdinary_18_model_multi_peptide_eye.jpg', TOP, .5), en='Eyes & lashes', h1='眼周和睫毛，各有专门的一款', h1s='Caffeine 眼精华 · 胜肽眼精华 · 眼霜 · 睫毛眉毛精华',
+      key=('TheOrdinary_12_benefits_multi_peptide_ha.jpg', (.6, 0, 1, 1), .5), key_t='5 款怎么选', how=('TheOrdinary_19_cover_multi_peptide_eye.jpg', None, .3), tex=('TheOrdinary_12_benefits_multi_peptide_ha.jpg', (.6, 0, 1, 1), .3)),
+ dict(id='to07', brand='TheOrdinary', hero=('TheOrdinary_13_model_copper_peptides.jpg', TOP, .5), en='Lips & sets', h1='唇部护理，加上入门套装', h1s='唇部精华 · 润唇膏 · 迷你三件套 · 日常三件套',
+      key=('TheOrdinary_04_ingredients_hyaluronic_acid_b5.jpg', (.55, .2, 1, 1), .5), key_t='4 款怎么选', how=('TheOrdinary_03_model_hyaluronic_acid_b5.jpg', TOP, .7), tex=('TheOrdinary_02_ingredients_niacinamide_zinc.jpg', (.55, 0, 1, 1), .5)),
+ dict(id='to08', brand='TheOrdinary', hero=('TheOrdinary_10_cover_glycolic_toner.jpg', None, .3), en='Brightening serums', h1='想要好气色，看这 3 瓶', h1s='2% 熊果苷 · 23% 纯维C · 10% 壬二酸',
+      key=('TheOrdinary_16_ingredients_retinol_emulsion.jpg', (.6, 0, 1, 1), .5), key_t='3 款怎么选', how=('TheOrdinary_01_model_niacinamide_zinc.jpg', TOP, .5), tex=('TheOrdinary_02_ingredients_niacinamide_zinc.jpg', (.55, 0, 1, 1), .4)),
+ dict(id='to09', brand='TheOrdinary', hero=('TheOrdinary_01_model_niacinamide_zinc.jpg', TOP, .5), en='For oily skin', h1='偏油、毛孔，按步骤来', h1s='2% 水杨酸 · 10% 硫粉霜 · 偏油三件套',
+      key=('TheOrdinary_09_ingredients_glycolic_toner.jpg', (.5, .25, 1, 1), .5), key_t='3 款怎么选', how=('TheOrdinary_08_model_glycolic_toner.jpg', TOP, .5), tex=('TheOrdinary_02_ingredients_niacinamide_zinc.jpg', (.55, 0, 1, 1), .5)),
+ dict(id='to10', brand='TheOrdinary', hero=('TheOrdinary_20_model_hair_density_serum.jpg', TOP, .5), en='Multi-Peptide Serum for Hair Density', h1='头皮精华，每天滴一滴', h1s='多重胜肽头皮精华 30mL · 60mL',
+      key=('TheOrdinary_21_infographic_hair_density_serum.jpg', (.6, .3, 1, 1), .5), key_t='两个容量怎么选', how=('TheOrdinary_20_model_hair_density_serum.jpg', TOP, .3), tex=('TheOrdinary_21_infographic_hair_density_serum.jpg', (.6, .3, 1, 1), .3)),
+]

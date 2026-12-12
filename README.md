@@ -5,36 +5,42 @@ This repository keeps the small programs used for the Kiki2U Taobao shop, so the
 
 ## 放什么，不放什么 · What goes in, what never goes in
 
-**放 · In:** 只放程序本身（.py 等），和说明它怎么用的文字。
+**放 · In:** 只放程序本身，和说明怎么用的文字。
 Only the programs themselves and short notes on how to use them.
 
-**绝不放 · Never:** 密码、API 密钥（OpenAI 等）、登录信息、价格表和成本表、客人资料、订单、图片和视频。
-Passwords, API keys (OpenAI etc.), logins, price or cost sheets, customer data, orders, images or videos.
+**绝不放 · Never:** 密码、API 密钥（OpenAI 等）、登录信息、价格表和成本表、客人资料、订单、图片和视频、整份上架文案。
+Passwords, API keys (OpenAI etc.), logins, price or cost sheets, customer data, orders, images or videos, full listing copy.
 
-程序需要密钥时，从电脑的环境变量读取（例如 `OPENAI_API_KEY`），不写进文件。
-When a program needs a key, it reads it from the computer's environment (for example `OPENAI_API_KEY`), never from a file in here.
-
-每次提交前都会运行 `tools/check_secrets.py` 检查。
-Every commit is checked first with `tools/check_secrets.py`.
+程序需要密钥时，从电脑的环境变量读取（例如 `OPENAI_API_KEY`），不写进文件。每次提交前都用 `tools/check_secrets.py` 检查一遍。
+A program that needs a key reads it from the computer's environment (for example `OPENAI_API_KEY`), never from a file here. Every commit is checked first with `tools/check_secrets.py`.
 
 ## 每个文件夹是什么 · What each folder holds
 
 | 文件夹 Folder | 做什么 What it does |
 |---|---|
-| `images-layout/` | 排版出图：把文案排成详情页的专业资料屏（1080×1440）等。Lays out the professional information screens for detail pages. |
-| `banned-words/` | 违禁词扫描：交付前扫标题、文案、图上的字。Scans titles, copy and image text for Taobao banned words before delivery. |
-| `pricing/` | 定价计算：按店里的定价规则算售价、利润。Works out selling prices and margins by the shop's pricing rules. |
-| `chatgpt-briefs/` | 生成给 ChatGPT 出图用的说明稿（brief）。Generates the content brief that ChatGPT uses to make images. |
-| `qc-ocr/` | 上传前检查：识别图上的字（OCR），查错字、违禁词、产品对不对。Checks images before upload: reads the text on them (OCR), looks for typos, banned words and the right product. |
+| `pro/` | Claude 的专业资料屏：把一个链接的资料（.json）排成详情页长图，按品牌配色。附 4 个做好的样例（理肤泉01、Medicube01、DermaVeen01、Clear Skincare08）。Lays out Claude's professional information screens for a detail page in the brand's colours, from one .json per listing; 4 finished examples included. |
+| `tanv4/` | 中文字体小帮手，`pro/` 要用它。Chinese font helper that `pro/` needs. |
+| `briefs/` | 给 ChatGPT 出图的说明稿：生成 brief、清掉内部用词（库存、myAPI、RRP）、和官网逐条对照、标记核对状态、整批跑。Builds the content brief for ChatGPT images, strips internal wording, checks it against the official site point by point, marks it checked, and runs a batch. |
+| `qc/` | 上传前检查 ChatGPT 的图：识别图上的字（OCR）再扫违禁词；检查全成分有没有连在一起或拼错。Checks ChatGPT images before upload: reads the text on them, scans for banned words, and audits ingredient lists for joined or misspelt names. |
+| `oral7/` | 违禁词扫描 `scan.sh`。Banned-word scan. |
+| `lrp/` | 成分和研究小帮手：英文成分转国家标准中文名、成分名修正、重点成分的研究说明和来源、旧版吸引版屏。Ingredient and research helpers: English INCI to standard Chinese names, name fixes, research lines with sources, older attractive-style screens. |
+| `bv5/` | 10–11 日的单品套图程序（旧样式，留作参考）。The 10–11 Dec per-product set builders (older look, kept for reference). |
+| `pricing/` | 定价程序（还没收到，到了放这里）。Pricing programs (not received yet; they go here). |
 | `tools/` | 仓库自己的检查工具。Checks for this repository itself. |
 
-每个程序的具体用法写在它所在文件夹的 `README.md` 里。
-How to run each program is written in the `README.md` inside its folder.
+每个程序的详细用法见 [SOURCE-NOTES.md](SOURCE-NOTES.md)（做这些程序的 Claude 写的说明）。
+How to run each program is in [SOURCE-NOTES.md](SOURCE-NOTES.md), written by the Claude that made them.
 
-## 程序清单 · Program list
+## 用之前要知道 · Before running anything
 
-（程序到了以后在这里补上一行一个。One line per program is added here as programs arrive.）
+- 程序里的路径还指向原来的临时文件夹（`/tmp/...`），换电脑用之前要改路径。
+  Paths inside the programs still point at the old temporary folders (`/tmp/...`); change them before running elsewhere.
+- 要装 Python、Pillow、numpy，`qc/` 还要 rapidocr-onnxruntime；字体用 Noto Sans CJK 和 Inter。
+  Needs Python, Pillow and numpy; `qc/` also needs rapidocr-onnxruntime; fonts are Noto Sans CJK and Inter.
+- 没放进来的（是资料不是程序）：各链接的文案模块 `lrp/*_listings.py`、官网图片、IECIC 成分表 csv、价格表。
+  Left out as data, not code: the listing copy modules `lrp/*_listings.py`, official photos, the IECIC ingredient csv, price sheets.
 
-| 程序 Program | 文件夹 Folder | 一句话 In one line |
-|---|---|---|
-| `check_secrets.py` | `tools/` | 提交前查有没有密钥、密码、私人资料。Looks for keys, passwords and private data before a commit. |
+## 已知待改 · Known to-do
+
+- `lrp/mk_inci.py`：12 日 Kelsie 定的规矩（含「硬」字的标准中文成分名照写，例如 硬脂酸）还没写进程序的禁用词逻辑。
+  `lrp/mk_inci.py`: Kelsie's 12 Dec ruling (write standard Chinese ingredient names that contain 硬, such as 硬脂酸) is not yet in its ban logic.

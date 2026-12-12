@@ -1,0 +1,635 @@
+{
+ "theme": {
+  "shop": "Kiki2U家｜澳洲直邮",
+  "style": "clean",
+  "bg": [
+   255,
+   249,
+   238
+  ],
+  "bg2": [
+   255,
+   236,
+   200
+  ],
+  "ink": [
+   44,
+   32,
+   20
+  ],
+  "acc": [
+   255,
+   178,
+   36
+  ],
+  "acc2": [
+   196,
+   88,
+   0
+  ],
+  "deep": [
+   222,
+   110,
+   0
+  ],
+  "mute": [
+   120,
+   96,
+   70
+  ]
+ },
+ "product": {
+  "name": "medicube 维C棉片 + 胜肽面膜",
+  "en": "medicube Deep Vita C Pad · Deep Peptide Radiance Mask",
+  "photo": "/tmp/claude-0/-home-user/a37f2d08-9a7d-57f5-af76-8485b00e789e/scratchpad/lrp/src/mcvc_w.png",
+  "crop": null,
+  "nums": [
+   [
+    "70 片",
+    "维C棉片\n150 g\n韩国制造"
+   ],
+   [
+    "+13.7%",
+    "7 天自测\n表层水分"
+   ],
+   [
+    "4 种",
+    "面膜里的\n胜肽数量"
+   ],
+   [
+    "27 mL",
+    "面膜每片的精华量"
+   ],
+   [
+    "pH 3.5–5.5",
+    "棉片酸碱度"
+   ],
+   [
+    "5–10 分钟",
+    "棉片局部敷的时间"
+   ],
+   [
+    "10–20 分钟",
+    "面膜每次敷的时间"
+   ]
+  ],
+  "lines": [
+   "棉片：沙棘水打底，含稳定型维C衍生物和烟酰胺",
+   "面膜：4 种胜肽，加透明质酸、烟酰胺、泛醇、神经酰胺 NP",
+   "品牌公布数据，个人感受不同"
+  ],
+  "src": "资料：medicube 官网产品页",
+  "ingr": [
+   {
+    "cn": "维C衍生物",
+    "en": "3-O-Ethyl Ascorbic Acid · 维C爽肤棉片",
+    "big": [
+     "维C",
+     "稳定型维C衍生物：3-邻-乙基抗坏血酸"
+    ],
+    "what": "棉片用沙棘水打底，加稳定型维C衍生物，所以棉片带一点天然的黄色，颜色来自沙棘。",
+    "study": "健康皮肤里维生素C 含量很高；涂在皮肤上的稳定型维C衍生物是常见护肤成分。",
+    "src": "Pullar JM et al. Nutrients 2017;9:866"
+   },
+   {
+    "cn": "烟酰胺",
+    "en": "Niacinamide · 棉片和面膜都有",
+    "big": [
+     "2 款",
+     "棉片和面膜两款都含烟酰胺"
+    ],
+    "what": "护肤品里常见的成分，两款产品的成分表里都有。",
+    "study": "研究里坚持涂烟酰胺的人，皮肤纹理比对照组好。",
+    "src": "Bissett DL et al. Dermatol Surg 2005;31:860-5"
+   },
+   {
+    "cn": "胜肽",
+    "en": "Peptides · 胜肽弹润面膜",
+    "big": [
+     "4 种",
+     "乙酰基二肽-1 鲸蜡酯、乙酰基六肽-1、棕榈酰三肽-5、乙酰基八肽-3"
+    ],
+    "what": "面膜是乳霜质地的胜肽精华，官网写的感受是弹润、水润。",
+    "study": "胜肽是由几个氨基酸连起来的小分子，是护肤品常见成分。",
+    "src": "Gorouhi F, Maibach HI. Int J Cosmet Sci 2009;31:327-45",
+    "photo": "/tmp/claude-0/-home-user/a37f2d08-9a7d-57f5-af76-8485b00e789e/scratchpad/lrp/src/mcmask_w.png"
+   }
+  ],
+  "rows": [
+   {
+    "file": "品牌7天自测",
+    "label": "Brand test",
+    "title": "维C棉片：品牌 7 天自测",
+    "sub": "medicube 官网公布 · 品牌公布数据，个人感受不同",
+    "colw": 330,
+    "rows": [
+     [
+      "+13.7%",
+      "皮肤表层水分"
+     ],
+     [
+      "-43.5%",
+      "角质屑"
+     ],
+     [
+      "+7.9%",
+      "肤感纹理"
+     ],
+     [
+      "pH 3.5–5.5",
+      "棉片酸碱度（官网）"
+     ],
+     [
+      "4 类肤质",
+      "官网标注：混合、干性、油性、敏感肌都可用"
+     ],
+     [
+      "温和去角质",
+      "含葡糖酸内酯和乳酸（成分表原文）"
+     ]
+    ],
+    "note": "品牌公布数据，个人感受不同。"
+   },
+   {
+    "file": "两款怎么选",
+    "label": "Which one",
+    "title": "两款怎么选，怎么搭",
+    "sub": "每天一片棉片 · 每周 1–2 次面膜",
+    "colw": 300,
+    "rows": [
+     [
+      "维C爽肤棉片",
+      "每天，洁面后。皮肤摸着粗、上妆卡粉的人。沙棘黄色精华水棉片。"
+     ],
+     [
+      "胜肽弹润面膜",
+      "每周 1–2 次，晚上。熬夜后、皮肤看起来没精神的人。乳霜精华面膜。"
+     ],
+     [
+      "每天",
+      "洁面后一片维C棉片，擦一下爽肤，温和带走角质。"
+     ],
+     [
+      "每周 1–2 次",
+      "擦完棉片后敷一片胜肽面膜，给皮肤一次集中的水润。"
+     ],
+     [
+      "官方顺序",
+      "棉片 → Deep Vita C 精华 → Deep 胜肽眼霜 → 面霜 + 防晒（早上）。"
+     ]
+    ]
+   },
+   {
+    "file": "怎么用",
+    "label": "How to use",
+    "title": "怎么用",
+    "sub": "官方用法",
+    "colw": 300,
+    "rows": [
+     [
+      "棉片 第 1 步",
+      "洁面后用夹子取一片。"
+     ],
+     [
+      "棉片 第 2 步",
+      "压花的一面擦全脸，再用细的一面轻擦。"
+     ],
+     [
+      "棉片 也可以",
+      "在需要的地方敷 5–10 分钟。"
+     ],
+     [
+      "面膜 第 1 步",
+      "爽肤（或擦完维C棉片）后敷 10–20 分钟。"
+     ],
+     [
+      "面膜 第 2 步",
+      "取下后把剩下的精华轻拍到吸收，不用洗。"
+     ],
+     [
+      "白天",
+      "用棉片的日子白天要涂防晒。"
+     ]
+    ]
+   },
+   {
+    "file": "官网搭配",
+    "label": "Pairing",
+    "title": "官网搭配 · 怎么接着用",
+    "sub": "medicube 官网产品页的搭配",
+    "colw": 380,
+    "rows": [
+     [
+      "官网：维C棉片",
+      "官网步骤：洁面后先用维C棉片擦一遍，再接维C精华。"
+     ],
+     [
+      "官网：胜肽面膜",
+      "官网给面膜配的同系列：维C精华、维C面霜、胜肽眼霜。"
+     ],
+     [
+      "本店同系列有",
+      "维C胶囊霜 55g（面霜链接）、胜肽眼霜 30mL（精华和眼部链接）。"
+     ],
+     [
+      "两款一起用",
+      "擦完棉片后敷胜肽面膜，每周 1–2 次；取下面膜后涂面霜。"
+     ],
+     [
+      "早上",
+      "棉片之后接精华、面霜，出门前防晒。"
+     ]
+    ],
+    "note": "官网搭配来源：medicube.us 产品页（12 Dec 查看）。官网还配了美容仪，本店不卖，这里不写用法。"
+   },
+   {
+    "file": "常见问题和注意",
+    "label": "Good to know",
+    "title": "用之前看一眼",
+    "colw": 330,
+    "rows": [
+     [
+      "棉片为什么是黄色？",
+      "颜色来自沙棘，是天然的黄色。"
+     ],
+     [
+      "敏感肌能用吗？",
+      "官网标注敏感肌可用；皮肤敏感的人先隔天用。"
+     ],
+     [
+      "白天要防晒吗？",
+      "要。棉片含果酸类成分，果酸会让皮肤怕晒（美国 FDA 果酸说明）。"
+     ],
+     [
+      "面膜要洗吗？",
+      "不用洗，把剩下的精华轻拍到吸收。"
+     ],
+     [
+      "面膜布",
+      "纯素面膜布（官网标注）。"
+     ],
+     [
+      "注意",
+      "破损、发红处不要用；用后不舒服请停用。"
+     ]
+    ]
+   }
+  ],
+  "inci_list": [
+   {
+    "name": "维C爽肤棉片 70 片 全成分",
+    "file": "维C棉片",
+    "rows": [
+     [
+      "Hippophae Rhamnoides Water",
+      "沙棘（HIPPOPHAE RHAMNOIDES）水"
+     ],
+     [
+      "Water",
+      "水"
+     ],
+     [
+      "Methyl Gluceth-20",
+      "甲基葡糖醇聚醚-20"
+     ],
+     [
+      "Methylpropanediol",
+      "甲基丙二醇"
+     ],
+     [
+      "Niacinamide",
+      "烟酰胺"
+     ],
+     [
+      "Glycereth-26",
+      "甘油聚醚-26"
+     ],
+     [
+      "Methyl Gluceth-10",
+      "甲基葡糖醇聚醚-10"
+     ],
+     [
+      "Polyglycerin-3",
+      "聚甘油-3"
+     ],
+     [
+      "1,2-Hexanediol",
+      "1,2-己二醇"
+     ],
+     [
+      "Gluconolactone",
+      "葡糖酸内酯"
+     ],
+     [
+      "3-O-Ethyl Ascorbic Acid",
+      "3-邻-乙基抗坏血酸"
+     ],
+     [
+      "Ethylhexylglycerin",
+      "乙基己基甘油"
+     ],
+     [
+      "Cymbopogon Martini Oil",
+      "玫瑰草（CYMBOPOGON MARTINI）油"
+     ],
+     [
+      "Cymbopogon Nardus (Citronella) Oil",
+      "亚香茅（CYMBOPOGON NARDUS）油"
+     ],
+     [
+      "Adenosine",
+      "腺苷"
+     ],
+     [
+      "Butylene Glycol",
+      "丁二醇"
+     ],
+     [
+      "Disodium EDTA",
+      "EDTA 二钠"
+     ],
+     [
+      "Mentha Viridis (Spearmint) Extract",
+      "留兰香（MENTHA VIRIDIS）提取物"
+     ],
+     [
+      "Lactobacillus/Lemon Peel Ferment Extract",
+      "（中文名见包装）"
+     ],
+     [
+      "Geraniol",
+      "香叶醇"
+     ],
+     [
+      "Citronellol",
+      "香茅醇"
+     ],
+     [
+      "Coptis Japonica Extract",
+      "日本黄连（COPTIS JAPONICA）提取物"
+     ],
+     [
+      "Cucumis Melo (Melon) Seed Extract",
+      "甜瓜（CUCUMIS MELO）籽提取物"
+     ],
+     [
+      "Litsea Cubeba Fruit Oil",
+      "山鸡椒（LITSEA CUBEBA）果油"
+     ],
+     [
+      "Pelargonium Graveolens Extract",
+      "香叶天竺葵（PELARGONIUM GRAVEOLENS）提取物"
+     ],
+     [
+      "Allantoin",
+      "尿囊素"
+     ],
+     [
+      "Dipotassium Glycyrrhizate",
+      "甘草酸二钾"
+     ],
+     [
+      "Panthenol",
+      "泛醇"
+     ],
+     [
+      "Sodium Hyaluronate",
+      "透明质酸钠"
+     ],
+     [
+      "Lactic Acid",
+      "乳酸"
+     ],
+     [
+      "Glucose",
+      "葡萄糖"
+     ],
+     [
+      "Beta-Glucan",
+      "β-葡聚糖"
+     ],
+     [
+      "Linalool",
+      "芳樟醇"
+     ],
+     [
+      "Hyaluronic Acid",
+      "透明质酸"
+     ],
+     [
+      "Glycerin",
+      "甘油"
+     ],
+     [
+      "Caprylic/Capric Triglyceride",
+      "辛酸/癸酸甘油三酯"
+     ],
+     [
+      "Tocopherol",
+      "生育酚（维生素E）"
+     ],
+     [
+      "Cetyl Palmitate",
+      "鲸蜡醇棕榈酸酯"
+     ],
+     [
+      "Ubiquinone",
+      "泛醌"
+     ],
+     [
+      "Polysorbate 80",
+      "聚山梨醇酯-80"
+     ],
+     [
+      "Sorbitan Stearate",
+      "山梨坦硬脂酸酯"
+     ],
+     [
+      "Sodium Benzoate",
+      "苯甲酸钠"
+     ],
+     [
+      "Citric Acid",
+      "柠檬酸"
+     ],
+     [
+      "Hydrogenated Lecithin",
+      "氢化卵磷脂"
+     ],
+     [
+      "Palmitoyl Tripeptide-5",
+      "棕榈酰三肽-5"
+     ],
+     [
+      "Ergothioneine",
+      "麦角硫因"
+     ],
+     [
+      "Hesperidin",
+      "橙皮苷"
+     ],
+     [
+      "Palmitoyl Tetrapeptide-10",
+      "棕榈酰四肽-10"
+     ]
+    ],
+    "src": "medicube.us 官网"
+   },
+   {
+    "name": "胜肽弹润面膜 全成分",
+    "file": "胜肽面膜",
+    "rows": [
+     [
+      "Water",
+      "水"
+     ],
+     [
+      "Dipropylene Glycol",
+      "双丙甘醇"
+     ],
+     [
+      "Glycerin",
+      "甘油"
+     ],
+     [
+      "Butylene Glycol",
+      "丁二醇"
+     ],
+     [
+      "Niacinamide",
+      "烟酰胺"
+     ],
+     [
+      "1,2-Hexanediol",
+      "1,2-己二醇"
+     ],
+     [
+      "Cetyl Ethylhexanoate",
+      "鲸蜡醇乙基己酸酯"
+     ],
+     [
+      "Panthenol",
+      "泛醇"
+     ],
+     [
+      "Allantoin",
+      "尿囊素"
+     ],
+     [
+      "Xylitol",
+      "木糖醇"
+     ],
+     [
+      "Centella Asiatica Leaf Extract",
+      "积雪草（CENTELLA ASIATICA）叶提取物"
+     ],
+     [
+      "Lactobacillus Ferment Lysate",
+      "乳酸杆菌发酵溶胞产物"
+     ],
+     [
+      "Lactococcus Ferment Lysate",
+      "乳酸菌发酵溶胞产物"
+     ],
+     [
+      "Bifida Ferment Lysate",
+      "二裂酵母发酵产物溶胞产物"
+     ],
+     [
+      "Caprylyl Glycol",
+      "辛甘醇"
+     ],
+     [
+      "Sorbitan Laurate",
+      "山梨坦月桂酸酯"
+     ],
+     [
+      "Hydrogenated Lecithin",
+      "氢化卵磷脂"
+     ],
+     [
+      "Hydrolyzed Hyaluronic Acid",
+      "水解透明质酸"
+     ],
+     [
+      "Tocopherol",
+      "生育酚（维生素E）"
+     ],
+     [
+      "Asiaticoside",
+      "积雪草苷"
+     ],
+     [
+      "Madecassic Acid",
+      "羟基积雪草酸"
+     ],
+     [
+      "Asiatic Acid",
+      "积雪草酸"
+     ],
+     [
+      "Acetyl Dipeptide-1 Cetyl Ester",
+      "乙酰基二肽-1 鲸蜡酯"
+     ],
+     [
+      "Acetyl Hexapeptide-1",
+      "乙酰基六肽-1"
+     ],
+     [
+      "Palmitoyl Tripeptide-5",
+      "棕榈酰三肽-5"
+     ],
+     [
+      "Beta-Glucan",
+      "β-葡聚糖"
+     ],
+     [
+      "Ceramide NP",
+      "神经酰胺 NP"
+     ],
+     [
+      "Acetyl Octapeptide-3",
+      "乙酰基八肽-3"
+     ],
+     [
+      "Hydrogenated Vegetable Oil",
+      "氢化植物油*"
+     ],
+     [
+      "Behenyl Alcohol",
+      "山嵛醇"
+     ],
+     [
+      "Polyglyceryl-3 Methylglucose Distearate",
+      "聚甘油-3 甲基葡糖二硬脂酸酯"
+     ],
+     [
+      "Arginine",
+      "精氨酸"
+     ],
+     [
+      "Carbomer",
+      "卡波姆"
+     ],
+     [
+      "Adenosine",
+      "腺苷"
+     ],
+     [
+      "Hydroxyethylcellulose",
+      "羟乙基纤维素"
+     ],
+     [
+      "Ethylhexylglycerin",
+      "乙基己基甘油"
+     ],
+     [
+      "Disodium EDTA",
+      "EDTA 二钠"
+     ]
+    ],
+    "src": "skinsort.com"
+   }
+  ]
+ }
+}

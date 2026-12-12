@@ -1,0 +1,526 @@
+{
+ "theme": {
+  "bg": [
+   246,
+   250,
+   245
+  ],
+  "bg2": [
+   220,
+   238,
+   226
+  ],
+  "ink": [
+   18,
+   50,
+   38
+  ],
+  "acc": [
+   64,
+   168,
+   116
+  ],
+  "acc2": [
+   0,
+   104,
+   71
+  ],
+  "deep": [
+   0,
+   104,
+   71
+  ],
+  "mute": [
+   80,
+   110,
+   95
+  ],
+  "shop": "Kiki2U家｜澳洲直邮",
+  "style": "clean"
+ },
+ "product": {
+  "name": "DermaVeen 日常滋养 燕麦洗护 7 款",
+  "en": "DermaVeen Daily Nourish · Wash + Lotion + Bar",
+  "photo": "/tmp/claude-0/-home-user/a37f2d08-9a7d-57f5-af76-8485b00e789e/scratchpad/brand_off/DermaVeen/DermaVeen_04_product_daily_nourish_wash.jpg",
+  "crop": null,
+  "nums": [
+   [
+    "2 倍",
+    "15 分钟\n含水量\n22 人测试"
+   ],
+   [
+    "48 小时",
+    "身体乳\n品牌写的\n保湿时间"
+   ],
+   [
+    "95%",
+    "用 2 周\n觉得起皮\n少了"
+   ],
+   [
+    "7 款",
+    "沐浴露、身体乳、洁肤皂"
+   ],
+   [
+    "3 种大小",
+    "250mL、500mL、1L"
+   ],
+   [
+    "115 g",
+    "洁肤皂"
+   ],
+   [
+    "早晚",
+    "身体乳各涂一次"
+   ]
+  ],
+  "lines": [
+   "胶体燕麦：纯天然燕麦；全系列无香精、无皂基、pH 平衡",
+   "沐浴露 + 身体乳两步配套测过（22 人，2023）",
+   "沐浴露和身体乳澳洲制造；品牌公布数据，个人感受不同"
+  ],
+  "src": "资料：dermaveen.com.au 官网产品页和包装",
+  "ingr": [
+   {
+    "cn": "胶体燕麦",
+    "en": "Colloidal Oatmeal · 7 款都有",
+    "big": [
+     "7 款",
+     "沐浴露、身体乳、洁肤皂都含胶体燕麦"
+    ],
+    "what": "磨得很细的燕麦粉。在皮肤上形成一层保护膜，帮皮肤留住水分。洁肤皂的成分表里，它排在头位。",
+    "study": "综述介绍：胶体燕麦常用在干燥、敏感皮肤的护理里，帮皮肤留住水分。",
+    "src": "Kurtz ES, Wallo W. J Drugs Dermatol 2007",
+    "img": {
+     "img": "/tmp/claude-0/-home-user/a37f2d08-9a7d-57f5-af76-8485b00e789e/scratchpad/brand_off/DermaVeen/DermaVeen_05_lifestyle_lotion_loofah.jpg",
+     "crop": [
+      0,
+      60,
+      515,
+      400
+     ],
+     "w": 760,
+     "cap": "图片：DermaVeen 官网 · 日常滋养沐浴露"
+    }
+   },
+   {
+    "cn": "甘油 + PCA 钠",
+    "en": "Glycerin · Sodium PCA · 沐浴露和身体乳",
+    "big": [
+     "2 种",
+     "吸水的保湿成分，洗的时候也不干涩"
+    ],
+    "photo": "/tmp/claude-0/-home-user/a37f2d08-9a7d-57f5-af76-8485b00e789e/scratchpad/brand_off/DermaVeen/DermaVeen_03_product_daily_nourish_lotion.jpg",
+    "what": "甘油和 PCA 钠都是护肤品里常见的保湿成分，帮皮肤表层抓住水分。沐浴露里有，洗完不发紧。",
+    "study": "皮肤容易干的人坚持用保湿产品，皮肤状态更稳定（汇总 77 项研究的综述，其中 6 项研究 607 人）。",
+    "src": "van Zuuren EJ et al. Cochrane 综述 2017"
+   }
+  ],
+  "rows": [
+   {
+    "file": "品牌测试",
+    "label": "Brand test",
+    "title": "品牌做过的保湿测试",
+    "sub": "沐浴露 + 身体乳两步 · 22 人 · 2023",
+    "colw": 300,
+    "rows": [
+     [
+      "2 倍",
+      "两步用完 15 分钟内，皮肤含水量是用前的两倍（22 人仪器测试）。"
+     ],
+     [
+      "全部受试者",
+      "同一批 22 人配套用 2 周后，自己觉得皮肤更光滑。"
+     ],
+     [
+      "95%",
+      "用 2 周后，觉得起皮看起来少了。"
+     ],
+     [
+      "48 小时",
+      "身体乳：品牌写 48 小时保湿。"
+     ]
+    ],
+    "note": "来源：dermaveen.com.au 产品页。品牌公布数据，个人感受不同。",
+    "img": {
+     "img": "/tmp/claude-0/-home-user/a37f2d08-9a7d-57f5-af76-8485b00e789e/scratchpad/brand_off/DermaVeen/DermaVeen_07_extra_hydration_48hr.jpg",
+     "crop": [
+      0,
+      235,
+      515,
+      515
+     ],
+     "w": 700,
+     "cap": "图片：DermaVeen 官网 · 沐浴露和身体乳"
+    }
+   },
+   {
+    "file": "配方逻辑",
+    "label": "The formula",
+    "title": "先温和洗，再把水留住",
+    "sub": "为什么这几样放在一起",
+    "colw": 300,
+    "rows": [
+     [
+      "胶体燕麦",
+      "7 款都有。帮皮肤留住水分，是整个系列的主角。"
+     ],
+     [
+      "沐浴露",
+      "无皂基、pH 平衡，轻微起泡。甘油和 PCA 钠让皮肤洗完不干涩；含 SLES 起泡。"
+     ],
+     [
+      "身体乳",
+      "甘油吸水，液体石蜡和凡士林帮皮肤把水留住，还有椰子油。清爽不油，吸收快。"
+     ],
+     [
+      "洁肤皂",
+      "用温和的合成洁面成分代替普通肥皂，加甘油和蓖麻油。"
+     ],
+     [
+      "没有的",
+      "全系列无香精、无皂基。"
+     ]
+    ],
+    "note": "成分作用为公开资料整理，不是本产品的测试结果。"
+   },
+   {
+    "file": "7款怎么选",
+    "label": "Which one",
+    "title": "7 款怎么选",
+    "sub": "3 种东西 · 3 种大小",
+    "colw": 330,
+    "rows": [
+     [
+      "沐浴露 250mL / 500mL / 1L",
+      "每天洗澡用。皮肤干、敏感的人，全家一起用。500mL 官网页写宝宝和老人都能用。"
+     ],
+     [
+      "身体乳 250mL / 500mL / 1L",
+      "洗完澡马上涂，早晚各一次。想要清爽不油的人。"
+     ],
+     [
+      "洁肤皂 115g",
+      "洗澡时用。出差旅行、健身房，或者喜欢用皂块的人。"
+     ],
+     [
+      "大小怎么选",
+      "先试 250mL；常用选 500mL；全家用选 1L。"
+     ],
+     [
+      "和特润系列的不同",
+      "日常滋养给一般干燥敏感的皮肤；特润给很干的皮肤，质地更润。"
+     ]
+    ]
+   },
+   {
+    "file": "怎么用",
+    "label": "How to use",
+    "title": "洗澡这样用",
+    "sub": "官网用法 · 洗完马上涂",
+    "colw": 300,
+    "rows": [
+     [
+      "沐浴露",
+      "挤在打湿的浴球、毛巾或手上，在身上轻轻揉开，冲干净。"
+     ],
+     [
+      "洁肤皂",
+      "在湿的皮肤上揉出泡，冲干净。皂块放在干的地方，用得更久。"
+     ],
+     [
+      "拍干",
+      "洗完轻轻拍干，别用力擦。"
+     ],
+     [
+      "身体乳",
+      "趁皮肤微湿，取足量涂全身，轻轻按摩到吸收。"
+     ],
+     [
+      "早上",
+      "再涂一次身体乳；干的地方可以多涂。"
+     ]
+    ],
+    "img": {
+     "img": "/tmp/claude-0/-home-user/a37f2d08-9a7d-57f5-af76-8485b00e789e/scratchpad/brand_off/DermaVeen/DermaVeen_06_lifestyle_shower.jpg",
+     "crop": [
+      0,
+      0,
+      255,
+      515
+     ],
+     "w": 440,
+     "cap": "图片：DermaVeen 官网 · 洗澡时"
+    }
+   },
+   {
+    "file": "官网搭配",
+    "label": "Pairing",
+    "title": "官网搭配 · 两步配套",
+    "sub": "沐浴露 + 身体乳，品牌配套测过",
+    "colw": 300,
+    "rows": [
+     [
+      "官网：两步",
+      "先用日常滋养沐浴露，拍干后马上涂日常滋养身体乳。品牌的 22 人测试就是这两步一起做的。"
+     ],
+     [
+      "用洁肤皂的人",
+      "洗完同样接日常滋养身体乳。"
+     ],
+     [
+      "皮肤很干",
+      "看本店 DermaVeen 特润系列链接，质地更润。"
+     ],
+     [
+      "宝宝专用",
+      "看本店 DermaVeen 宝宝 Baby Calmexa 链接。"
+     ]
+    ],
+    "note": "官网搭配来源：dermaveen.com.au 产品页（7 Dec 存下的官网资料）。"
+   },
+   {
+    "file": "常见问题和注意",
+    "label": "Good to know",
+    "title": "常见问题 · 用之前看一眼",
+    "colw": 330,
+    "rows": [
+     [
+      "宝宝能用吗？",
+      "500mL 官网页写全家都能用，包括宝宝。"
+     ],
+     [
+      "身体乳会不会油？",
+      "清爽不油，吸收快。"
+     ],
+     [
+      "洁肤皂是肥皂吗？",
+      "不是，是无皂基洁肤块，比普通肥皂温和。"
+     ],
+     [
+      "有香味吗？",
+      "全系列无香精。"
+     ],
+     [
+      "是澳洲版吗？",
+      "澳洲门店在售，澳洲品牌 iNova 出品，发货前核对规格和 EXP。"
+     ],
+     [
+      "新产品先小块试",
+      "在手臂内侧小块皮肤上一天涂两次，连续 7 到 10 天没问题再大面积用（美国皮肤科学会 AAD）。"
+     ],
+     [
+      "注意",
+      "只外用；进眼睛马上用清水冲；不舒服就停用。"
+     ]
+    ]
+   }
+  ],
+  "inci_list": [
+   {
+    "name": "日常滋养沐浴露 全成分",
+    "file": "沐浴露",
+    "rows": [
+     [
+      "Aqua",
+      "水"
+     ],
+     [
+      "Glycerin",
+      "甘油"
+     ],
+     [
+      "Sodium Laureth Sulfate",
+      "月桂醇聚醚硫酸酯钠"
+     ],
+     [
+      "Cocamidopropyl Betaine",
+      "椰油酰胺丙基甜菜碱"
+     ],
+     [
+      "Glycol Stearate",
+      "乙二醇硬脂酸酯"
+     ],
+     [
+      "Avena Sativa (Colloidal Oatmeal) Kernel Flour",
+      "燕麦（AVENA SATIVA）仁细粉"
+     ],
+     [
+      "Sodium PCA",
+      "PCA 钠"
+     ],
+     [
+      "Sodium Chloride",
+      "氯化钠"
+     ],
+     [
+      "Benzyl Alcohol",
+      "苯甲醇"
+     ],
+     [
+      "Sodium Citrate",
+      "柠檬酸钠"
+     ],
+     [
+      "Phenoxyethanol",
+      "苯氧乙醇"
+     ],
+     [
+      "Caprylyl Glycol",
+      "辛甘醇"
+     ],
+     [
+      "Disodium EDTA",
+      "EDTA 二钠"
+     ],
+     [
+      "Sodium Benzoate",
+      "苯甲酸钠"
+     ],
+     [
+      "Sorbic Acid",
+      "山梨酸"
+     ]
+    ],
+    "src": "dermaveen.com.au 官网 / 包装（500mL 页面顺序）"
+   },
+   {
+    "name": "日常滋养身体乳 全成分",
+    "file": "身体乳",
+    "rows": [
+     [
+      "Aqua",
+      "水"
+     ],
+     [
+      "Glycerin",
+      "甘油"
+     ],
+     [
+      "Paraffinum Liquidum",
+      "液体石蜡"
+     ],
+     [
+      "Stearic Acid",
+      "硬脂酸"
+     ],
+     [
+      "Avena Sativa (Colloidal Oatmeal) Kernel Flour",
+      "燕麦（AVENA SATIVA）仁细粉"
+     ],
+     [
+      "Petrolatum",
+      "矿脂"
+     ],
+     [
+      "Stearyl Alcohol",
+      "硬脂醇"
+     ],
+     [
+      "Ceteareth-20",
+      "鲸蜡硬脂醇聚醚-20"
+     ],
+     [
+      "Triethanolamine",
+      "三乙醇胺"
+     ],
+     [
+      "Hydroxyacetophenone",
+      "对羟基苯乙酮"
+     ],
+     [
+      "Glyceryl Stearate",
+      "甘油硬脂酸酯"
+     ],
+     [
+      "Dimethicone",
+      "聚二甲基硅氧烷"
+     ],
+     [
+      "Benzyl Alcohol",
+      "苯甲醇"
+     ],
+     [
+      "Phenoxyethanol",
+      "苯氧乙醇"
+     ],
+     [
+      "Sodium PCA",
+      "PCA 钠"
+     ],
+     [
+      "Cetyl Alcohol",
+      "鲸蜡醇"
+     ],
+     [
+      "Carbomer",
+      "卡波姆"
+     ],
+     [
+      "Cocos Nucifera Oil",
+      "椰子（COCOS NUCIFERA）油"
+     ]
+    ],
+    "src": "dermaveen.com.au 官网 / 包装（500mL 页面顺序）"
+   },
+   {
+    "name": "日常滋养洁肤皂 115g 全成分",
+    "file": "洁肤皂",
+    "rows": [
+     [
+      "Avena Sativa (Colloidal Oatmeal) Kernel Flour",
+      "燕麦（AVENA SATIVA）仁细粉"
+     ],
+     [
+      "Sodium Cocoyl Isethionate",
+      "椰油酰羟乙磺酸酯钠"
+     ],
+     [
+      "Disodium Lauryl Sulfosuccinate",
+      "月桂醇磺基琥珀酸酯二钠"
+     ],
+     [
+      "Zea Mays (Corn) Starch",
+      "玉米（ZEA MAYS）淀粉"
+     ],
+     [
+      "Glycerin",
+      "甘油"
+     ],
+     [
+      "Aqua",
+      "水"
+     ],
+     [
+      "Cetearyl Alcohol",
+      "鲸蜡硬脂醇"
+     ],
+     [
+      "Castor Seed Oil",
+      "蓖麻（RICINUS COMMUNIS）籽油"
+     ],
+     [
+      "Lactic Acid",
+      "乳酸"
+     ],
+     [
+      "Sorbic Acid",
+      "山梨酸"
+     ],
+     [
+      "Coco Betaine",
+      "椰油基甜菜碱"
+     ],
+     [
+      "Titanium Dioxide",
+      "二氧化钛"
+     ],
+     [
+      "Benzaldehyde",
+      "苯甲醛"
+     ]
+    ],
+    "src": "dermaveen.com.au 官网 / 包装"
+   }
+  ]
+ }
+}
