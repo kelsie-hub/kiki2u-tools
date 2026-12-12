@@ -25,7 +25,7 @@ A program that needs a key reads it from the computer's environment (for example
 | `oral7/` | 违禁词扫描 `scan.sh`。Banned-word scan. |
 | `lrp/` | 成分和研究小帮手：英文成分转国家标准中文名、成分名修正、重点成分的研究说明和来源、旧版吸引版屏。Ingredient and research helpers: English INCI to standard Chinese names, name fixes, research lines with sources, older attractive-style screens. |
 | `bv5/` | 10–11 日的单品套图程序（旧样式，留作参考）。The 10–11 Dec per-product set builders (older look, kept for reference). |
-| `pricing/` | 定价程序（还没收到，到了放这里）。Pricing programs (not received yet; they go here). |
+| `pricing/` | 定价计算：按店里的规则（汇率、运费、平台立减、35% 利润、两件装）算售价，并自查利润太低或大小规格价格倒挂。不含任何价格表或同行价。Works out selling prices by the shop rules and self-checks thin margins and size inversions. No price sheets or competitor prices. |
 | `tools/` | 仓库自己的检查工具。Checks for this repository itself. |
 
 每个程序的详细用法见 [SOURCE-NOTES.md](SOURCE-NOTES.md)（做这些程序的 Claude 写的说明）。
