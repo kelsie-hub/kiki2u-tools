@@ -1,0 +1,40 @@
+# Secrets and logins — never commit
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*credential*
+*token*.json
+cookies*
+*.cookies
+
+# Price sheets, cost sheets, customer and order data
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.tsv
+*.numbers
+*.db
+*.sqlite
+
+# Images, video, archives, documents
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.heic
+*.psd
+*.mp4
+*.mov
+*.zip
+*.pdf
+
+# Python leftovers
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
